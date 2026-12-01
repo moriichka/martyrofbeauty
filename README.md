@@ -1,3 +1,4 @@
-# 
 
-<img width="1042" height="1065" alt="imagen" src="https://github.com/user-attachments/assets/fcdef32a-7ec2-4d18-b3d8-28331bbffe20" />
+<img src= "[https://files.catbox.moe/j10ja7.png](https://files.catbox.moe/ueio63.jpg)" width="530" height="530"/>
+
+
